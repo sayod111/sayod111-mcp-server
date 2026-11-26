@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sayod111": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.sayod111.com/mcp"
+      ]
+    }
+  }
+}

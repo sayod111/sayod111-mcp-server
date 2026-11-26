@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sayod111/sayod111-radar",
+  "description": "8-radar B2B API: Shopify, Cyber/DMARC, SEC RIAs/Form D, Biotech/FDA, Recompetes, FMCSA, EU/UK.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sayod111.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/sayod111/sayod111-mcp-server",
+    "source": "github"
+  },
+  "websiteUrl": "https://sayod111.com/",
+  "title": "SAYOD 111 Intelligence Radar"
+}
