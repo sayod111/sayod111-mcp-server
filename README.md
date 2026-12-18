@@ -1,4 +1,6 @@
 # SAYOD 111 remote MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sayod111-sayod111-mcp-server-dc6fe0f3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sayod111-sayod111-mcp-server-dc6fe0f3)
+
 
 Connect a client to `https://mcp.sayod111.com/mcp` using Streamable HTTP. Start with the public tool list to inspect available calls. Paid operations require a separately issued API key.
 
